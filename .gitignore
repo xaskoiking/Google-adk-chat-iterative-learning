@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.adk/
+.gemini/
+.agent/
+*.png
+# Ignore images we copied for README if you want them private, 
+# but usually images for README are fine. 
+# Keep them if they are screenshots of the UI.
+# learning_save.png
+# learning_retrieve.png
